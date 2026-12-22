@@ -1,0 +1,4 @@
+class WaterAnimal extends Animal{
+
+	
+}
